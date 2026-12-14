@@ -6,14 +6,10 @@ from registration import create_registration, parse_seat_count
 from storage import save_registration
 
 
+
 def log_registration(email: str, password: str) -> None:
-    """Record a registration attempt.
-
-    SECURITY/PRIVACY NOTE: This intentionally exposes sensitive data
-    for the classroom security review.
-    """
-    print(f"REGISTRATION email={email} password={password}")
-
+    """Record a registration attempt without exposing the password."""
+    print(f"REGISTRATION email={email}")
 
 def display_events(events: list[dict]) -> None:
     print("\nAvailable Events")
@@ -42,14 +38,14 @@ def main() -> None:
     seat_text = input("Number of seats: ").strip()
     seats = parse_seat_count(seat_text)
 
-    check_in_code = input("Check-in code (optional): ").strip()
+ 
 
     registration = create_registration(
         name=name,
         email=email,
         event_name=event["name"],
         seats=seats,
-        check_in_code=check_in_code,
+        
     )
 
     save_registration(registration)

@@ -17,21 +17,21 @@ def parse_seat_count(value: str) -> int:
 
     return seats
 
-
 def create_registration(
     name: str,
     email: str,
     event_name: str,
     seats: int,
-    check_in_code: str = "",
 ) -> dict:
-    """Create a registration record."""
+    """Create a registration record containing only required information."""
     return {
         "name": name,
         "email": email,
         "event": event_name,
         "seats": seats,
+    }
         # PRIVACY NOTE: This value is intentionally stored even though the
         # application does not need it after the registration is created.
-        "check_in_code": check_in_code,
-    }
+        
+
+
