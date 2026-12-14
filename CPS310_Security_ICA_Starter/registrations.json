@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "name": "Jordan Lee",
+    "email": "Jordan@example.com",
+    "event": "Coding Workshop",
+    "seats": 2,
+    "check_in_code": ""
+  }
+]
